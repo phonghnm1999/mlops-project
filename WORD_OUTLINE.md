@@ -38,12 +38,12 @@ python app.py
 ```
 Mở [http://localhost:8000](http://localhost:8000).
 
-## 7. Screenshot cần chụp
+## 7. Screenshot 
 - MLflow UI: danh sách runs, run tốt nhất, artifacts.  
 - Model Registry: `DDM501c_best_model` ở stage Production.  
-- Flask app: trước và sau khi dự đoán.  
+- Flask app  
 
 ## 8. Kết luận
-- Mô hình tốt nhất: DecisionTree (ví dụ).  
+- Mô hình tốt nhất: DecisionTree .  
 - Pipeline đã đầy đủ: train, log, chọn best, Registry, Flask.  
 - Hướng phát triển: thêm XGBoost/LightGBM, Docker hóa, CI/CD.

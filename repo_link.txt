@@ -1,1 +1,1 @@
-Put your Git repository URL here.
+https://github.com/phonghnm1999/mlops-project.git
