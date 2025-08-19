@@ -1,0 +1,8 @@
+digest: 0e2f67c5
+name: dataset
+profile: '{"features_shape": [60, 7], "features_size": 420, "features_nbytes": 3360}'
+schema: '{"mlflow_tensorspec": {"features": "[{\"type\": \"tensor\", \"tensor-spec\":
+  {\"dtype\": \"float64\", \"shape\": [-1, 7]}}]", "targets": null}}'
+source: '{"tags": {"mlflow.user": "Phong", "mlflow.source.name": "train.py", "mlflow.source.type":
+  "LOCAL"}}'
+source_type: code

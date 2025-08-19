@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1755203084701
+current_stage: Staging
+description: ''
+last_updated_timestamp: 1755225533222
+name: DDM501c_best_model
+run_id: 766954945a7e4e1aad0464c1888c2cc7
+run_link: ''
+source: file:///C:/mlops_project/mlruns/911420020552300936/766954945a7e4e1aad0464c1888c2cc7/artifacts/best_model
+status: READY
+status_message: null
+storage_location: file:///C:/mlops_project/mlruns/911420020552300936/766954945a7e4e1aad0464c1888c2cc7/artifacts/best_model
+user_id: null
+version: 2

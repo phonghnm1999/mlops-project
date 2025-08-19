@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/mlops_project/mlruns/911420020552300936/ac7a5ee178974f69a0b5de24bb7b5778/artifacts
+end_time: 1755195894580
+entry_point_name: ''
+experiment_id: '911420020552300936'
+lifecycle_stage: active
+run_id: ac7a5ee178974f69a0b5de24bb7b5778
+run_name: PCA_Visualization
+run_uuid: ac7a5ee178974f69a0b5de24bb7b5778
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755195894400
+status: 3
+tags: []
+user_id: Phong

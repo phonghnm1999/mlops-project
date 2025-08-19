@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/mlops_project/mlruns/911420020552300936/dc85123b38dd43638e87bf877380ee8a/artifacts
+end_time: 1755195908767
+entry_point_name: ''
+experiment_id: '911420020552300936'
+lifecycle_stage: active
+run_id: dc85123b38dd43638e87bf877380ee8a
+run_name: KNN
+run_uuid: dc85123b38dd43638e87bf877380ee8a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755195905720
+status: 3
+tags: []
+user_id: Phong

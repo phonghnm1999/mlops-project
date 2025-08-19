@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/mlops_project/mlruns/911420020552300936/16f9f5fc05de490c9039422ebfed9a60/artifacts
+end_time: 1755536585633
+entry_point_name: ''
+experiment_id: '911420020552300936'
+lifecycle_stage: active
+run_id: 16f9f5fc05de490c9039422ebfed9a60
+run_name: SVC
+run_uuid: 16f9f5fc05de490c9039422ebfed9a60
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755536582647
+status: 3
+tags: []
+user_id: Phong

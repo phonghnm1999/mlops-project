@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/mlops_project/mlruns/911420020552300936/8f83782ddb464ca4bfc54eb5009c080f/artifacts
+end_time: 1755236570946
+entry_point_name: ''
+experiment_id: '911420020552300936'
+lifecycle_stage: active
+run_id: 8f83782ddb464ca4bfc54eb5009c080f
+run_name: RandomForest
+run_uuid: 8f83782ddb464ca4bfc54eb5009c080f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755236566200
+status: 3
+tags: []
+user_id: Phong

@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/mlops_project/mlruns/911420020552300936/c089158ef3ab4fc5899712a2cc0fc71d/artifacts
+end_time: 1755228483348
+entry_point_name: ''
+experiment_id: '911420020552300936'
+lifecycle_stage: active
+run_id: c089158ef3ab4fc5899712a2cc0fc71d
+run_name: DecisionTree
+run_uuid: c089158ef3ab4fc5899712a2cc0fc71d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755228480447
+status: 3
+tags: []
+user_id: Phong

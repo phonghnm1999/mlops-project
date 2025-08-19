@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/mlops_project/mlruns/911420020552300936/d85d1398b9f84deca7b2e99b3843b8d3/artifacts
+end_time: 1755235815830
+entry_point_name: ''
+experiment_id: '911420020552300936'
+lifecycle_stage: active
+run_id: d85d1398b9f84deca7b2e99b3843b8d3
+run_name: Best_Model
+run_uuid: d85d1398b9f84deca7b2e99b3843b8d3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755235813246
+status: 3
+tags: []
+user_id: Phong

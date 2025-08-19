@@ -1,0 +1,6 @@
+artifact_location: mlflow-artifacts:/165828793786144694
+creation_time: 1755231458953
+experiment_id: '165828793786144694'
+last_update_time: 1755231458953
+lifecycle_stage: active
+name: Iris Model Comparison

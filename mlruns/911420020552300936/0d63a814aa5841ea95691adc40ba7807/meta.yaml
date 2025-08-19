@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/mlops_project/mlruns/911420020552300936/0d63a814aa5841ea95691adc40ba7807/artifacts
+end_time: 1755236573638
+entry_point_name: ''
+experiment_id: '911420020552300936'
+lifecycle_stage: active
+run_id: 0d63a814aa5841ea95691adc40ba7807
+run_name: LogisticRegression
+run_uuid: 0d63a814aa5841ea95691adc40ba7807
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755236570953
+status: 3
+tags: []
+user_id: Phong

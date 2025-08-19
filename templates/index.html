@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Dự đoán với mô hình ML</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        form { margin-top: 20px; }
+        input { margin: 5px; padding: 5px; }
+        button { padding: 8px 12px; margin-top: 10px; }
+    </style>
+</head>
+<body>
+    <h2>Ứng dụng Dự đoán (Best Model)</h2>
+    <form action="/predict" method="post">
+        <label>Nhập 7 đặc trưng (features):</label><br>
+        {% for i in range(7) %}
+            <input type="number" step="any" name="feature{{ i }}" placeholder="Feature {{ i+1 }}"><br>
+        {% endfor %}
+        <button type="submit">Dự đoán</button>
+    </form>
+</body>
+</html>
+
